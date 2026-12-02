@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Naury Utility — real Windows tweaks for games</title>
+    <meta name="description" content="393 real Windows tweaks for gaming, each one verified after it's applied and reversible with one click. Free with 5 Discord invites.">
+    <meta property="og:title" content="Naury Utility">
+    <meta property="og:description" content="393 real Windows tweaks for gaming. Verified, reversible, one click.">
+    <meta property="og:image" content="assets/img/banner-poster.jpg">
+    <meta name="theme-color" content="#07021C">
+    <link rel="icon" href="assets/img/logo.png">
+    <link rel="preload" href="assets/fonts/unbounded-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"><span id="progress"></span></div>
+<div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+    <a class="nav-brand" href="#top" aria-label="Naury Utility home">
+        <img src="assets/img/logo.png" alt="" width="34" height="34">
+        <span>Naury Utility</span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+        <a href="#stream">Tweaks</a>
+        <a href="#how">How it works</a>
+        <a href="#free">Get it free</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-small" href="#free">Get it free</a>
+</header>
+
+<main id="main">
+    <!-- ═════════ Hero ═════════ -->
+    <section class="hero" id="top">
+        <canvas class="stars" id="stars" aria-hidden="true"></canvas>
+        <div class="hero-copy">
+            <h1 class="hero-title" id="hero-title">Your PC was built for more.</h1>
+            <p class="hero-sub">Naury Utility applies <strong>393 real Windows tweaks</strong> for games, then checks that each one actually took. Every value is saved before it changes, so one click puts it back.</p>
+            <div class="hero-cta">
+                <a class="btn" href="#free" data-magnetic>Get it free</a>
+                <a class="btn btn-ghost" href="#stream">See what it changes</a>
+            </div>
+            <ul class="hero-proof">
+                <li>Free with 5 invites</li>
+                <li>Windows 10 and 11</li>
+                <li>Reads your real hardware first</li>
+                <li>Undo any tweak, any time</li>
+            </ul>
+        </div>
+        <div class="hero-orb" aria-hidden="true">
+            <div class="orb-glow"></div>
+            <video class="orb-video" autoplay muted loop playsinline poster="assets/img/logo-poster.jpg">
+                <source src="assets/video/logo.webm" type="video/webm">
+                <source src="assets/video/logo.mp4" type="video/mp4">
+            </video>
+        </div>
+        <a class="scroll-cue" href="#stream" aria-label="Scroll to the tweak list"><span></span></a>
+    </section>
+
+    <!-- ═════════ Cinta de ajustes (bucle infinito, reacciona a la velocidad del scroll) ═════════ -->
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+    <!-- ═════════ Signature: the tweak stream (pinned + scrubbed) ═════════ -->
+    <section class="stream" id="stream" aria-labelledby="stream-title">
+        <div class="stream-inner">
+            <div class="stream-count">
+                <span class="count-num" id="count-num">393</span>
+                <h2 id="stream-title" class="count-label">real tweaks.<br>Not presets.</h2>
+                <p class="count-note">Each one is a specific registry value, service or Windows setting, named so you know exactly what changes.</p>
+            </div>
+            <div class="stream-cols" id="stream-cols" aria-hidden="true"></div>
+        </div>
+    </section>
+
+    <!-- ═════════ How it works (a real sequence) ═════════ -->
+    <section class="how" id="how" aria-labelledby="how-title">
+        <div class="how-inner">
+            <div class="how-steps">
+                <h2 id="how-title" class="section-title">Three steps, nothing hidden.</h2>
+                <ol class="steps">
+                    <li class="step is-active" data-step="0">
+                        <span class="step-n">1</span>
+                        <div><h3>Sign in with Discord</h3><p>Your key is tied to your Discord account and to this PC, so nobody else can use it.</p></div>
+                    </li>
+                    <li class="step" data-step="1">
+                        <span class="step-n">2</span>
+                        <div><h3>Pick what to change</h3><p>Every tweak says what it does and how risky it is. Start with the safe ones, leave Extreme mode for later.</p></div>
+                    </li>
+                    <li class="step" data-step="2">
+                        <span class="step-n">3</span>
+                        <div><h3>Apply, then verify</h3><p>Naury reads Windows again after applying. If something was refused, you see it, and nothing is left half-done.</p></div>
+                    </li>
+                </ol>
+            </div>
+
+            <!-- Ventana de la app (maqueta HTML que cambia con cada paso) -->
+            <div class="appwin" aria-hidden="true">
+                <div class="appwin-bar"><img src="assets/img/logo.png" alt=""><span>Naury Utility</span><i></i><i></i><i></i></div>
+                <div class="appwin-body">
+                    <div class="pane pane-login is-on">
+                        <h4>Activate your license</h4>
+                        <div class="fake-discord"><b></b>Sign in with Discord</div>
+                        <div class="fake-user"><span class="av"></span><span>naury_player</span><em>Switch</em></div>
+                        <div class="fake-input">NAURY-7KQ2-PX9M-AB3C</div>
+                        <div class="fake-btn">Activate</div>
+                    </div>
+                    <div class="pane pane-pick">
+                        <h4>Performance</h4>
+                        <div class="tw"><span class="sw on"></span><div><b>Ultimate Performance Plan</b><small>Unlocks the maximum performance power plan.</small></div><em class="safe">Safe</em></div>
+                        <div class="tw"><span class="sw on"></span><div><b>Disable SysMain</b><small>Prevents 100% disk usage.</small></div><em class="safe">Safe</em></div>
+                        <div class="tw"><span class="sw"></span><div><b>Disable Memory Integrity</b><small>Up to 5-10% FPS, less protection.</small></div><em class="risk">Risky</em></div>
+                        <div class="tw"><span class="sw on"></span><div><b>Remove Startup App Delay</b><small>Apps launch right away at sign-in.</small></div><em class="safe">Safe</em></div>
+                        <div class="applybar">3 tweaks selected <span>Apply</span></div>
+                    </div>
+                    <div class="pane pane-done">
+                        <h4>Applying 3 tweaks</h4>
+                        <div class="log"><i></i>Ultimate Performance Plan <small>applied and verified</small></div>
+                        <div class="log"><i></i>Disable SysMain <small>applied and verified</small></div>
+                        <div class="log"><i></i>Remove Startup App Delay <small>applied and verified</small></div>
+                        <div class="bar"><span></span></div>
+                        <div class="toast-fake">Restart your PC for all changes to take effect.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═════════ What it touches (typographic list, opens on click) ═════════ -->
+    <section class="cats" aria-labelledby="cats-title">
+        <h2 id="cats-title" class="section-title">Where the 393 go.</h2>
+        <div class="cats-head">
+            <p class="section-sub">Open a group to see some of what's inside.</p>
+            <div class="cat-sort" role="group" aria-label="Sort groups">
+                <button type="button" class="is-active" data-sort="size" aria-pressed="true">Most tweaks</button>
+                <button type="button" data-sort="az" aria-pressed="false">A–Z</button>
+            </div>
+        </div>
+        <ul class="cat-list" id="cat-list"></ul>
+    </section>
+
+    <!-- ═════════ Undo, explained ═════════ -->
+    <section class="undo" aria-labelledby="undo-title">
+        <div class="undo-copy">
+            <h2 id="undo-title" class="section-title">Nothing you can't take back.</h2>
+            <p>Before a tweak touches anything, Naury stores the exact original value: the data, its type, even whether the key existed at all. Restoring puts that back, not a guessed "default".</p>
+            <p>Tweaks that only make sense on certain hardware, like NVIDIA settings or a specific network card option, are skipped when your PC doesn't have it.</p>
+        </div>
+        <ol class="undo-flow" aria-label="What happens when you apply a tweak">
+            <li><b>Read</b><span>Current value from your registry</span></li>
+            <li><b>Save</b><span>Exact copy stored on your PC</span></li>
+            <li><b>Apply</b><span>Only the values that tweak needs</span></li>
+            <li><b>Verify</b><span>Read again to confirm it took</span></li>
+        </ol>
+    </section>
+
+    <!-- ═════════ Beyond tweaks ═════════ -->
+    <section class="tools" aria-labelledby="tools-title">
+        <h2 id="tools-title" class="section-title">And the stuff you'd do by hand.</h2>
+        <dl class="tool-list">
+            <div><dt>Game profiles</dt><dd>One click gives a game the dedicated GPU and high CPU priority.</dd></div>
+            <div><dt>Benchmark</dt><dd>Single-core, multi-core and real disk speed, with a score history.</dd></div>
+            <div><dt>Cleanup</dt><dd>Temp files, browser caches and leftover Windows Update downloads.</dd></div>
+            <div><dt>Startup</dt><dd>See what slows your boot and switch it off without uninstalling.</dd></div>
+            <div><dt>Repair</dt><dd>Network, audio, Explorer, Store and a full DISM + SFC repair.</dd></div>
+            <div><dt>Uninstall</dt><dd>Remove bloatware and the leftovers other uninstallers forget.</dd></div>
+        </dl>
+    </section>
+
+    <!-- ═════════ Gratis con invitaciones ═════════ -->
+    <section class="free" id="free" aria-labelledby="free-title">
+        <div class="free-copy">
+            <h2 id="free-title" class="section-title">Free. Just bring five friends.</h2>
+            <p class="section-sub">No payments and no trials. Invite 5 friends to our Discord, and once they verify you get a free key linked to your account.</p>
+            <ol class="free-steps">
+                <li><b>Join our Discord</b><span>Downloads, updates and support all live there.</span></li>
+                <li><b>Invite 5 friends</b><span>Share your own invite link. Naury Utility shows your progress when you sign in.</span></li>
+                <li><b>They verify</b><span>An invite counts once your friend verifies and stays in the server.</span></li>
+                <li><b>Get your key</b><span>At 5 invites, open a ticket and we'll send you your key.</span></li>
+                <li><b>Sign in and unlock</b><span>Open Naury Utility, sign in with Discord and enter your key. No card.</span></li>
+            </ol>
+            <div class="free-cta">
+                <a class="btn" href="#" data-link="discord" data-magnetic>Join our Discord</a>
+                <a class="btn btn-ghost" href="#" data-link="download">Download Naury Utility</a>
+            </div>
+            <p class="free-note">Fake invites or invites that leave don't count. Each key works with one Discord account on one PC; support can move it.</p>
+        </div>
+        <div class="unlock" aria-hidden="true">
+            <svg class="unlock-ring" viewBox="0 0 220 220">
+                <circle class="ring-bg" cx="110" cy="110" r="96"/>
+                <circle class="ring-fill" id="ring-fill" cx="110" cy="110" r="96"/>
+            </svg>
+            <div class="unlock-core">
+                <span class="unlock-num" id="unlock-num">5</span>
+                <span class="unlock-of">of 5 invites</span>
+            </div>
+            <div class="unlock-friends"><span class="friend"></span><span class="friend"></span><span class="friend"></span><span class="friend"></span><span class="friend"></span></div>
+            <div class="unlock-badge" id="unlock-badge">Unlocked</div>
+            <div class="unlock-sparks" id="unlock-sparks"></div>
+        </div>
+    </section>
+
+    <!-- ═════════ FAQ ═════════ -->
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+        <h2 id="faq-title" class="section-title">Questions.</h2>
+        <div class="faq-list">
+            <details><summary>Is it safe for my PC?</summary><div class="faq-a"><p>Every tweak is labelled Safe, Moderate or Risky. Safe ones change settings Windows itself exposes. Each change is saved first and can be restored exactly. For bigger changes, the app helps you create a Windows restore point.</p></div></details>
+            <details><summary>Can anti-cheat ban me for using it?</summary><div class="faq-a"><p>Naury only changes Windows settings: it doesn't inject into games or touch game files, so it doesn't work like a cheat. Each game sets its own anti-cheat rules, though, so we can't promise what a third party will do. A few Extreme tweaks, like disabling Memory Integrity, are flagged because some anti-cheats require them on.</p></div></details>
+            <details><summary>Will I actually get more FPS?</summary><div class="faq-a"><p>It depends on your PC. Gains come from removing background work, latency and power saving. The built-in benchmark lets you measure before and after instead of taking our word for it.</p></div></details>
+            <details><summary>Is it really free?</summary><div class="faq-a"><p>Yes. There's nothing to pay. You get a free key by inviting 5 friends to our Discord who verify and stay.</p></div></details>
+            <details><summary>How do I unlock it?</summary><div class="faq-a"><p>Join our Discord, invite 5 friends and wait for them to verify. Then open a ticket to get your key, open Naury Utility, click Sign in with Discord and enter it.</p></div></details>
+            <details><summary>Does it work on Windows 10?</summary><div class="faq-a"><p>Yes, Windows 10 and 11, 64-bit. Tweaks that only exist on Windows 11 are skipped on Windows 10.</p></div></details>
+            <details><summary>Why is it linked to my PC?</summary><div class="faq-a"><p>So nobody can share one access across many PCs. We only store a one-way hash of your hardware, never the serial numbers. Changing PC? Open a ticket and we'll move it.</p></div></details>
+        </div>
+    </section>
+
+    <!-- ═════════ Final CTA ═════════ -->
+    <section class="final" aria-labelledby="final-title">
+        <video class="final-video" autoplay muted loop playsinline poster="assets/img/download-poster.jpg" aria-hidden="true">
+            <source src="assets/video/download.webm" type="video/webm">
+            <source src="assets/video/download.mp4" type="video/mp4">
+        </video>
+        <h2 id="final-title" data-scramble="Ready when you are.">Ready when you are.</h2>
+        <a class="btn" href="#free" data-magnetic>Get it free</a>
+    </section>
+</main>
+
+<footer class="footer">
+    <video class="footer-video" autoplay muted loop playsinline poster="assets/img/footer-poster.jpg" aria-hidden="true">
+        <source src="assets/video/footer.webm" type="video/webm">
+        <source src="assets/video/footer.mp4" type="video/mp4">
+    </video>
+    <div class="footer-row">
+        <span>© <span id="year">2026</span> Naury Utility</span>
+        <nav aria-label="Footer">
+            <a href="#" data-link="discord">Discord</a>
+            <a href="legal/notice.html">Legal notice</a>
+            <a href="legal/terms.html">Terms of use</a>
+            <a href="legal/privacy.html">Privacy</a>
+            <a href="legal/cookies.html">Cookies</a>
+        </nav>
+    </div>
+</footer>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/SplitText.min.js"></script>
+<script src="vendor/Flip.min.js"></script>
+<script src="vendor/ScrambleTextPlugin.min.js"></script>
+<script src="vendor/DrawSVGPlugin.min.js"></script>
+<script src="vendor/CustomEase.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/tweaks-data.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
